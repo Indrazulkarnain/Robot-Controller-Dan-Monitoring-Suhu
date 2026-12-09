@@ -30,5 +30,7 @@ include : Header files.
 lib : Additional libraries.
 platformio.ini : Project configuration.
 
+Use the following link to access the dashboard; the password is (1212): https://gregarious-rabanadas-5a858e.netlify.app
+
 Repository:
 https://github.com/Indrazulkarnain/Robot-Controller-Dan-Monitoring-Suhu
